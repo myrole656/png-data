@@ -12,31 +12,7 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer"
-          },
-          {
-            "name": "Series",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Share of women among owners or rights-bearers of agricultural land",
-                "Total agricultural population with ownership or secure rights over agricultural land, by sex",
-                ""
-              ]
-            }
-          },
-          {
-            "name": "Unit",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Percentage",
-                "% agricultual female population",
-                "% agricultual male population",
-                "% agricultual population",
-                ""
-              ]
-            }
+            "type": "number"
           },
           {
             "name": "Value",

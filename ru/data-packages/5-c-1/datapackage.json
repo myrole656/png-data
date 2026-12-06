@@ -12,35 +12,12 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Год"
           },
           {
-            "name": "Series",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Countries with systems to track and make public allocations for gender equality and women's empowerment",
-                "Systems for public allocations on gender equality and women's empowerment",
-                ""
-              ]
-            },
-            "title": "Series"
-          },
-          {
-            "name": "Unit",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "1: Approaches requirement, 0: Does not meet requirement; 2: Fully meets requirement",
-                ""
-              ]
-            },
-            "title": "Unit"
-          },
-          {
             "name": "Value",
-            "type": "integer",
+            "type": "number",
             "title": "Value"
           }
         ]

@@ -12,33 +12,8 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer",
+            "type": "number",
             "title": "Year"
-          },
-          {
-            "name": "Series",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Women who make their own informed decisions regarding contraceptive use",
-                "Women who make their own informed decisions regarding reproductive healthcare",
-                "Women who make their own informed decisions regarding sexual relations",
-                "Women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive healthcare",
-                ""
-              ]
-            },
-            "title": "Series"
-          },
-          {
-            "name": "Unit",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "% of female aged 15-49",
-                ""
-              ]
-            },
-            "title": "Unit"
           },
           {
             "name": "Value",

@@ -12,28 +12,7 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer"
-          },
-          {
-            "name": "Series",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months",
-                ""
-              ]
-            }
-          },
-          {
-            "name": "Unit",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "% of female aged 15 and above",
-                "% of female aged 15-49",
-                ""
-              ]
-            }
+            "type": "number"
           },
           {
             "name": "Value",

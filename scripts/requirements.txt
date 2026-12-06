@@ -8,3 +8,11 @@ pydantic==1.*
 # back to a source build that fails. Remove this pin only after moving the
 # workflows to a newer Python.
 lxml<6
+
+# sdg-build pins pandas to 1.x but leaves numpy unpinned, so pip takes numpy 2
+# and pairs it with pandas 1.5.3 - whose compiled extensions were built against
+# numpy 1.x. Importing pandas then dies with "numpy.dtype size changed".
+# This never showed up on Python 3.8 because numpy 2 requires 3.9 or newer, so
+# pip had no choice but to pick numpy 1.x. Raising the workflows to 3.11 is what
+# let numpy 2 in, so this pin has to travel with that change.
+numpy<2

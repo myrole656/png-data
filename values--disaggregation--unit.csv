@@ -9,15 +9,17 @@ Value,Disaggregation combinations using this value,Number of indicators
 3rd wealth quintile,1,1
 4th wealth quintile,1,1
 5th wealth quintile (richest),1,1
+% change per annum,1,1
+% change per capita per annum,1,1
 Female,1,1
 Index,3,3
-Kg per 1 USD (2015) GDP,1,1
+Kg per 1 USD (2015) GDP,2,2
 Kg per capita,1,1
 Male,1,1
 Megajoules per unit of GDP in 2017 PPP,1,1
 Micrograms per m3,1,1
 Million 2021 US dollars,1,1
-Million 2022 US dollars,4,4
+Million 2022 US dollars,5,5
 Million passenger-km,1,1
 Million TEU,1,1
 Million ton-km,1,1
@@ -30,11 +32,27 @@ Number,3,3
 % of children 48 to 59 months,1,1
 % of children under 1,1,1
 % of children under 5,1,1
+% of female aged 15-24,1,1
 % of female aged 18-29,1,1
+% of female labour force aged 15-24,1,1
+% of female labour force aged 15+,1,1
+% of female labour force aged 25+,1,1
+% of female labour force without disability,1,1
 % of forest area,1,1
 % of GDP (2015 USD),1,1
 % of GDP,3,3
+% of labour force aged 15-24,1,1
+% of labour force aged 15+,1,1
+% of labour force aged 25+,1,1
+% of labour force with disability,1,1
+% of labour force without disability,1,1
 % of land area,1,1
+% of male aged 15-24,1,1
+% of male labour force aged 15-24,1,1
+% of male labour force aged 15+,1,1
+% of male labour force aged 25+,1,1
+% of male labour force without disability,1,1
+% of population aged 15-24,1,1
 % of population,6,4
 % of prison population,1,1
 % of rural population,4,3
@@ -49,7 +67,8 @@ Percentage,23,18
 Ratio (age group’s share in parliament over share in total population),1,1
 Ratio (women's share in parliament over share in total population),1,1
 Rural,1,1
-Tons per capita,2,2
+Score from 0 (better) to 10 (worse) compliance with labour rights,1,1
+Tons per capita,4,4
 Tons per hectare,1,1
 Total,1,1
 Urban,1,1
